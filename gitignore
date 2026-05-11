@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Environment / secrets — NEVER commit these
+.env
+*.env
+secrets.py
+
+# Certificate PDFs — keep these local, don't upload to GitHub
+certs/
+*.pdf
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
